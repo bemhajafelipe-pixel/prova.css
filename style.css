@@ -1,0 +1,137 @@
+.navbar{
+    color: white;
+    background-color: rgb(21, 21, 21);
+}
+.cards {    
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.cardapio{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.cardapio2{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.card {
+    width: 300px;
+}
+
+.estrela {
+    color: gold;
+}
+
+.logo {
+    box-shadow:
+        0 0 30px rgba(247, 193, 0, 0.9),
+        0 20px 50px rgba(0, 0, 0, 0.9);
+}
+
+.letra-inicial{
+    color: gold;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(21, 21, 21);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    background-color: black;
+    padding: 20px;
+}
+
+.logo{
+    font-size: 2rem;
+    color: #f5b000;
+    font-weight: bold;
+}
+.card{
+    background-color: rgb(29, 29, 29);
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+
+.card img{
+    width: 100%;
+    border-radius: 20px;
+
+    transition: 0.5s;
+}
+
+.card img:hover{
+    transform: scale(1.08);
+}
+
+.card h1{
+    margin-top: 20px;
+      color: rgb(245, 176, 0);
+}
+
+.card p{
+    margin-top: 15px;
+    color: rgb(221, 221, 221);
+}
+
+.btn{
+    margin-top: 25px;
+    background-color: rgb(241, 173, 0);
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    animation: piscar 5s infinite;
+}
+
+@keyframes piscar{
+      0%{
+        background-color: gold;
+      }
+      50%{
+        background-color: red;
+      }
+      100%{
+        background-color: gold;
+      }
+}
+
+.card-title{
+    color: white;
+}
+
+.btn-detalhes{
+    display: inline-block;
+    background-color: rgb(245, 176, 0);
+    color: black;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.compras{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
